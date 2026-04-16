@@ -1,0 +1,58 @@
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"Client connected: hl5svj from ::1"}
+{"level":"info","message":"Client disconnected: hl5svj"}
+{"level":"info","message":"Client connected: ztdyjb from ::1"}
+{"level":"info","message":"Client disconnected: ztdyjb"}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"Client connected: 2b94q8 from ::1"}
+{"level":"info","message":"Client disconnected: 2b94q8"}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"Client connected: 1xvf1g from ::1"}
+{"level":"info","message":"Client disconnected: 1xvf1g"}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"Client connected: 3qm0a from ::1"}
+{"level":"info","message":"Client connected: z2os9a from ::1"}
+{"level":"info","message":"Command from z2os9a: IMPLANT_CHECK_IN"}
+{"level":"info","message":"Command from 3qm0a: "}
+{"level":"info","message":"Command from 3qm0a: "}
+{"level":"info","message":"Command from 3qm0a: "}
+{"level":"info","message":"Command from 3qm0a: "}
+{"level":"info","message":"Command from 3qm0a: "}
+{"level":"info","message":"Client disconnected: 3qm0a"}
+{"level":"info","message":"Client connected: dmphs7 from ::1"}
+{"level":"info","message":"Command from dmphs7: "}
+{"level":"info","message":"Command from dmphs7: whoami"}
+{"level":"info","message":"Client disconnected: dmphs7"}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"[+] Client connected to C2"}
+{"level":"info","message":"[CMD]: whoami"}
+{"level":"info","message":"[CMD]: "}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"[+] Client connected to C2"}
+{"level":"info","message":"[CMD]: "}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"[+] Client connected to C2"}
+{"level":"info","message":"[+] Client connected to C2"}
+{"level":"info","message":"[CMD]: IMPLANT_CHECK_IN"}
+{"level":"info","message":"[CMD]: "}
+{"level":"info","message":"C2 Backend running at http://localhost:3001"}
+{"level":"info","message":"WebSocket C2 running on port 8080"}
+{"level":"info","message":"Database synchronized"}
+{"level":"info","message":"[+] Client connected to C2"}
